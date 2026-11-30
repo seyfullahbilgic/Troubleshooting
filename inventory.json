@@ -7,7 +7,8 @@
     "title_en": "VMware HA Cluster Host Isolation Error",
     "url": "https://seyfullahbilgic.com/blog.html?post=vmware-ha-cluster-sorunu",
     "publication_status": "published",
-    "match": "vmware-ha-cluster-sorunu"
+    "match": "vmware-ha-cluster-sorunu",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "Supabase public.articles",
@@ -17,7 +18,8 @@
     "title_en": "VMware HA Cluster Host Isolation Error",
     "url": "https://seyfullahbilgic.com/blog.html?post=vmware-ha-cluster-sorunu",
     "publication_status": "published",
-    "match": "vmware-ha-cluster-sorunu"
+    "match": "vmware-ha-cluster-sorunu",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "articles.json",
@@ -27,7 +29,8 @@
     "title_en": "Recovering FSMO Roles After a Domain Controller Failure",
     "url": "https://seyfullahbilgic.com/blog.html?post=ad-fsmo-role-recovery",
     "publication_status": "published",
-    "match": "ad-fsmo-role-recovery"
+    "match": "ad-fsmo-role-recovery",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "Supabase public.articles",
@@ -37,7 +40,8 @@
     "title_en": "Recovering FSMO Roles After a Domain Controller Failure",
     "url": "https://seyfullahbilgic.com/blog.html?post=ad-fsmo-role-recovery",
     "publication_status": "published",
-    "match": "ad-fsmo-role-recovery"
+    "match": "ad-fsmo-role-recovery",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "articles.json",
@@ -47,7 +51,8 @@
     "title_en": "Group Policies Not Applying to Client Machines",
     "url": "https://seyfullahbilgic.com/blog.html?post=gpo-not-applying-clients",
     "publication_status": "published",
-    "match": "gpo-not-applying-clients"
+    "match": "gpo-not-applying-clients",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "Supabase public.articles",
@@ -57,7 +62,8 @@
     "title_en": "Group Policies Not Applying to Client Machines",
     "url": "https://seyfullahbilgic.com/blog.html?post=gpo-not-applying-clients",
     "publication_status": "published",
-    "match": "gpo-not-applying-clients"
+    "match": "gpo-not-applying-clients",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "articles.json",
@@ -67,7 +73,8 @@
     "title_en": "Fortigate Site-to-Site VPN Phase 2 Mismatch",
     "url": "https://seyfullahbilgic.com/blog.html?post=fortigate-ipsec-phase2-mismatch",
     "publication_status": "published",
-    "match": "fortigate-ipsec-phase2-mismatch"
+    "match": "fortigate-ipsec-phase2-mismatch",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "Supabase public.articles",
@@ -77,7 +84,8 @@
     "title_en": "Fortigate Site-to-Site VPN Phase 2 Mismatch",
     "url": "https://seyfullahbilgic.com/blog.html?post=fortigate-ipsec-phase2-mismatch",
     "publication_status": "published",
-    "match": "fortigate-ipsec-phase2-mismatch"
+    "match": "fortigate-ipsec-phase2-mismatch",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "articles.json",
@@ -87,7 +95,8 @@
     "title_en": "Veeam Backup Jobs Failing with VSS Errors",
     "url": "https://seyfullahbilgic.com/blog.html?post=veeam-backup-vss-failure",
     "publication_status": "published",
-    "match": "veeam-backup-vss-failure"
+    "match": "veeam-backup-vss-failure",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "Supabase public.articles",
@@ -97,7 +106,8 @@
     "title_en": "Veeam Backup Jobs Failing with VSS Errors",
     "url": "https://seyfullahbilgic.com/blog.html?post=veeam-backup-vss-failure",
     "publication_status": "published",
-    "match": "veeam-backup-vss-failure"
+    "match": "veeam-backup-vss-failure",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "articles.json",
@@ -107,7 +117,8 @@
     "title_en": "Exchange Server Mail Queue Getting Stuck",
     "url": "https://seyfullahbilgic.com/blog.html?post=exchange-mail-queue-stuck",
     "publication_status": "published",
-    "match": "exchange-mail-queue-stuck"
+    "match": "exchange-mail-queue-stuck",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "Supabase public.articles",
@@ -117,7 +128,8 @@
     "title_en": "Exchange Server Mail Queue Getting Stuck",
     "url": "https://seyfullahbilgic.com/blog.html?post=exchange-mail-queue-stuck",
     "publication_status": "published",
-    "match": "exchange-mail-queue-stuck"
+    "match": "exchange-mail-queue-stuck",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "articles.json",
@@ -127,7 +139,8 @@
     "title_en": "Log Files Filling Up Disk on a Linux Server",
     "url": "https://seyfullahbilgic.com/blog.html?post=linux-disk-full-log-rotation",
     "publication_status": "published",
-    "match": "linux-disk-full-log-rotation"
+    "match": "linux-disk-full-log-rotation",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "Supabase public.articles",
@@ -137,7 +150,8 @@
     "title_en": "Log Files Filling Up Disk on a Linux Server",
     "url": "https://seyfullahbilgic.com/blog.html?post=linux-disk-full-log-rotation",
     "publication_status": "published",
-    "match": "linux-disk-full-log-rotation"
+    "match": "linux-disk-full-log-rotation",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "articles.json",
@@ -147,7 +161,8 @@
     "title_en": "Sudden High CPU Usage on a Mikrotik Router",
     "url": "https://seyfullahbilgic.com/blog.html?post=mikrotik-high-cpu-winbox",
     "publication_status": "published",
-    "match": "mikrotik-high-cpu-winbox"
+    "match": "mikrotik-high-cpu-winbox",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "Supabase public.articles",
@@ -157,7 +172,8 @@
     "title_en": "Sudden High CPU Usage on a Mikrotik Router",
     "url": "https://seyfullahbilgic.com/blog.html?post=mikrotik-high-cpu-winbox",
     "publication_status": "published",
-    "match": "mikrotik-high-cpu-winbox"
+    "match": "mikrotik-high-cpu-winbox",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "articles.json",
@@ -167,7 +183,8 @@
     "title_en": "SQL Server Database Going into 'Suspect' Mode",
     "url": "https://seyfullahbilgic.com/blog.html?post=sql-server-suspect-database",
     "publication_status": "published",
-    "match": "sql-server-suspect-database"
+    "match": "sql-server-suspect-database",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "Supabase public.articles",
@@ -177,7 +194,8 @@
     "title_en": "SQL Server Database Going into 'Suspect' Mode",
     "url": "https://seyfullahbilgic.com/blog.html?post=sql-server-suspect-database",
     "publication_status": "published",
-    "match": "sql-server-suspect-database"
+    "match": "sql-server-suspect-database",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "articles.json",
@@ -187,7 +205,8 @@
     "title_en": "Endpoint Central Agents Losing Communication with the Server",
     "url": "https://seyfullahbilgic.com/blog.html?post=endpoint-central-agent-offline",
     "publication_status": "published",
-    "match": "endpoint-central-agent-offline"
+    "match": "endpoint-central-agent-offline",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "Supabase public.articles",
@@ -197,7 +216,8 @@
     "title_en": "Endpoint Central Agents Losing Communication with the Server",
     "url": "https://seyfullahbilgic.com/blog.html?post=endpoint-central-agent-offline",
     "publication_status": "published",
-    "match": "endpoint-central-agent-offline"
+    "match": "endpoint-central-agent-offline",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "articles.json",
@@ -207,7 +227,8 @@
     "title_en": "Internal DNS Resolution Issues After a Server Migration",
     "url": "https://seyfullahbilgic.com/blog.html?post=dns-resolution-after-migration",
     "publication_status": "published",
-    "match": "dns-resolution-after-migration"
+    "match": "dns-resolution-after-migration",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "Supabase public.articles",
@@ -217,7 +238,8 @@
     "title_en": "Internal DNS Resolution Issues After a Server Migration",
     "url": "https://seyfullahbilgic.com/blog.html?post=dns-resolution-after-migration",
     "publication_status": "published",
-    "match": "dns-resolution-after-migration"
+    "match": "dns-resolution-after-migration",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "articles.json",
@@ -227,7 +249,8 @@
     "title_en": "Fixing Wazuh Dashboard's 'illegal_argument_exception' Error",
     "url": "https://seyfullahbilgic.com/blog.html?post=wazuh-dashboard-illegal-argument-exception",
     "publication_status": "published",
-    "match": "wazuh-dashboard-illegal-argument-exception"
+    "match": "wazuh-dashboard-illegal-argument-exception",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "Supabase public.articles",
@@ -237,7 +260,8 @@
     "title_en": "Fixing Wazuh Dashboard's 'illegal_argument_exception' Error",
     "url": "https://seyfullahbilgic.com/blog.html?post=wazuh-dashboard-illegal-argument-exception",
     "publication_status": "published",
-    "match": "wazuh-dashboard-illegal-argument-exception"
+    "match": "wazuh-dashboard-illegal-argument-exception",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "Wazuh-Mapping-Fix",
@@ -245,9 +269,10 @@
     "category": "security",
     "title_tr": "Wazuh Dashboard'da 'illegal_argument_exception' Hatasının Çözümü",
     "title_en": "Fixing Wazuh Dashboard's 'illegal_argument_exception' Error",
-    "url": "https://seyfullahbilgic.com/blog.html?post=wazuh-dashboard-illegal-argument-exception",
+    "url": "https://github.com/seyfullahbilgic/Wazuh-Mapping-Fix/blob/main/README-TR.md",
     "publication_status": "published",
-    "match": "wazuh-dashboard-illegal-argument-exception"
+    "match": "wazuh-dashboard-illegal-argument-exception",
+    "match_type": "same-incident-public-document"
   },
   {
     "source": "articles.json",
@@ -257,7 +282,8 @@
     "title_en": "Endpoint Central Agent 'Bad CPU Type' Error on Apple Silicon Macs",
     "url": "https://seyfullahbilgic.com/blog.html?post=endpoint-central-macos-apple-silicon-agent",
     "publication_status": "published",
-    "match": "endpoint-central-macos-apple-silicon-agent"
+    "match": "endpoint-central-macos-apple-silicon-agent",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "Supabase public.articles",
@@ -267,7 +293,8 @@
     "title_en": "Endpoint Central Agent 'Bad CPU Type' Error on Apple Silicon Macs",
     "url": "https://seyfullahbilgic.com/blog.html?post=endpoint-central-macos-apple-silicon-agent",
     "publication_status": "published",
-    "match": "endpoint-central-macos-apple-silicon-agent"
+    "match": "endpoint-central-macos-apple-silicon-agent",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "ManageEngine-Endpoint-Central-macOS-Apple-Silicon-Agent-Installation-Guide",
@@ -275,9 +302,10 @@
     "category": "security",
     "title_tr": "Apple Silicon Mac'lerde Endpoint Central Ajanı 'Bad CPU type' Hatası",
     "title_en": "Endpoint Central Agent 'Bad CPU Type' Error on Apple Silicon Macs",
-    "url": "https://seyfullahbilgic.com/blog.html?post=endpoint-central-macos-apple-silicon-agent",
+    "url": "https://github.com/seyfullahbilgic/ManageEngine-Endpoint-Central-macOS-Apple-Silicon-Agent-Installation-Guide/blob/main/README.md",
     "publication_status": "published",
-    "match": "endpoint-central-macos-apple-silicon-agent"
+    "match": "endpoint-central-macos-apple-silicon-agent",
+    "match_type": "same-incident-public-document"
   },
   {
     "source": "articles.json",
@@ -287,7 +315,8 @@
     "title_en": "VirtualBox \"Document is empty\" Error (E_FAIL 0x80004005)",
     "url": "https://seyfullahbilgic.com/blog.html?post=virtualbox-document-is-empty-e-fail",
     "publication_status": "published",
-    "match": "virtualbox-document-is-empty-e-fail"
+    "match": "virtualbox-document-is-empty-e-fail",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "Supabase public.articles",
@@ -297,7 +326,8 @@
     "title_en": "VirtualBox \"Document is empty\" Error (E_FAIL 0x80004005)",
     "url": "https://seyfullahbilgic.com/blog.html?post=virtualbox-document-is-empty-e-fail",
     "publication_status": "published",
-    "match": "virtualbox-document-is-empty-e-fail"
+    "match": "virtualbox-document-is-empty-e-fail",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "articles.json",
@@ -307,7 +337,8 @@
     "title_en": "VirtualBox NVRAM Error: VERR_VFS_UNSUPPORTED_FORMAT",
     "url": "https://seyfullahbilgic.com/blog.html?post=virtualbox-nvram-verr-vfs-unsupported-format",
     "publication_status": "published",
-    "match": "virtualbox-nvram-verr-vfs-unsupported-format"
+    "match": "virtualbox-nvram-verr-vfs-unsupported-format",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "Supabase public.articles",
@@ -317,7 +348,8 @@
     "title_en": "VirtualBox NVRAM Error: VERR_VFS_UNSUPPORTED_FORMAT",
     "url": "https://seyfullahbilgic.com/blog.html?post=virtualbox-nvram-verr-vfs-unsupported-format",
     "publication_status": "published",
-    "match": "virtualbox-nvram-verr-vfs-unsupported-format"
+    "match": "virtualbox-nvram-verr-vfs-unsupported-format",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "articles.json",
@@ -327,7 +359,8 @@
     "title_en": "Cloudflare TLS 1.0/1.1 Disabled but SSL Labs Still Shows It as Enabled",
     "url": "https://seyfullahbilgic.com/blog.html?post=ssllabs-cache-eski-tls-sonucu",
     "publication_status": "published",
-    "match": "ssllabs-cache-eski-tls-sonucu"
+    "match": "ssllabs-cache-eski-tls-sonucu",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "Supabase public.articles",
@@ -337,7 +370,8 @@
     "title_en": "Cloudflare TLS 1.0/1.1 Disabled but SSL Labs Still Shows It as Enabled",
     "url": "https://seyfullahbilgic.com/blog.html?post=ssllabs-cache-eski-tls-sonucu",
     "publication_status": "published",
-    "match": "ssllabs-cache-eski-tls-sonucu"
+    "match": "ssllabs-cache-eski-tls-sonucu",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "articles.json",
@@ -347,7 +381,8 @@
     "title_en": "SharePoint & OneDrive - Access Issues on Reactivated Accounts",
     "url": "https://seyfullahbilgic.com/blog.html?post=sharepoint-onedrive-reactivated-account-access",
     "publication_status": "published",
-    "match": "sharepoint-onedrive-reactivated-account-access"
+    "match": "sharepoint-onedrive-reactivated-account-access",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "Supabase public.articles",
@@ -357,7 +392,8 @@
     "title_en": "SharePoint & OneDrive - Access Issues on Reactivated Accounts",
     "url": "https://seyfullahbilgic.com/blog.html?post=sharepoint-onedrive-reactivated-account-access",
     "publication_status": "published",
-    "match": "sharepoint-onedrive-reactivated-account-access"
+    "match": "sharepoint-onedrive-reactivated-account-access",
+    "match_type": "same-slug-and-incident"
   },
   {
     "source": "sharepoint-onedrive-access-fixer",
@@ -365,9 +401,10 @@
     "category": "system",
     "title_tr": "SharePoint & OneDrive - Yeniden Aktif Edilen Hesaplarda Erişim Sorunu",
     "title_en": "SharePoint & OneDrive - Access Issues on Reactivated Accounts",
-    "url": "https://seyfullahbilgic.com/blog.html?post=sharepoint-onedrive-reactivated-account-access",
+    "url": "https://github.com/seyfullahbilgic/sharepoint-onedrive-access-fixer/blob/main/README.md",
     "publication_status": "published",
-    "match": "sharepoint-onedrive-reactivated-account-access"
+    "match": "sharepoint-onedrive-reactivated-account-access",
+    "match_type": "same-incident-public-document"
   },
   {
     "source": "kubernetes-lab",
@@ -377,7 +414,8 @@
     "title_en": "Diagnosing Kubernetes CrashLoopBackOff",
     "url": "https://github.com/seyfullahbilgic/kubernetes-lab/blob/main/scenarios/crashloop/README.md",
     "publication_status": "published",
-    "match": "kubernetes-crashloopbackoff"
+    "match": "kubernetes-crashloopbackoff",
+    "match_type": "unique-lab-scenario"
   },
   {
     "source": "kubernetes-lab",
@@ -387,7 +425,8 @@
     "title_en": "Diagnosing Kubernetes ImagePullBackOff",
     "url": "https://github.com/seyfullahbilgic/kubernetes-lab/blob/main/scenarios/image-pull/README.md",
     "publication_status": "published",
-    "match": "kubernetes-imagepullbackoff"
+    "match": "kubernetes-imagepullbackoff",
+    "match_type": "unique-lab-scenario"
   },
   {
     "source": "kubernetes-lab",
@@ -397,7 +436,8 @@
     "title_en": "Diagnosing Kubernetes Service DNS and HTTP access",
     "url": "https://github.com/seyfullahbilgic/kubernetes-lab/blob/main/scenarios/dns/README.md",
     "publication_status": "published",
-    "match": "kubernetes-service-dns-http"
+    "match": "kubernetes-service-dns-http",
+    "match_type": "unique-lab-scenario"
   },
   {
     "source": "kubernetes-lab",
@@ -407,7 +447,8 @@
     "title_en": "Rolling back a Kubernetes Deployment",
     "url": "https://github.com/seyfullahbilgic/kubernetes-lab/blob/main/scenarios/rollout/README.md",
     "publication_status": "published",
-    "match": "kubernetes-rollout-rollback"
+    "match": "kubernetes-rollout-rollback",
+    "match_type": "unique-lab-scenario"
   },
   {
     "source": "kubernetes-lab",
@@ -417,7 +458,8 @@
     "title_en": "Checking Kubernetes RBAC and NetworkPolicy access",
     "url": "https://github.com/seyfullahbilgic/kubernetes-lab/blob/main/scenarios/access/README.md",
     "publication_status": "published",
-    "match": "kubernetes-rbac-networkpolicy-access"
+    "match": "kubernetes-rbac-networkpolicy-access",
+    "match_type": "unique-lab-scenario"
   },
   {
     "source": "docker-lab",
@@ -427,7 +469,8 @@
     "title_en": "Docker Compose service discovery failure",
     "url": "https://github.com/seyfullahbilgic/docker-lab/blob/main/README.md#troubleshoot",
     "publication_status": "published",
-    "match": "docker-compose-service-discovery"
+    "match": "docker-compose-service-discovery",
+    "match_type": "unique-lab-scenario"
   },
   {
     "source": "docker-lab",
@@ -437,7 +480,8 @@
     "title_en": "Docker Compose volume write permission issue",
     "url": "https://github.com/seyfullahbilgic/docker-lab/blob/main/README.md#troubleshoot",
     "publication_status": "published",
-    "match": "docker-compose-volume-write-permission"
+    "match": "docker-compose-volume-write-permission",
+    "match_type": "unique-lab-scenario"
   },
   {
     "source": "observability-lab",
@@ -447,7 +491,8 @@
     "title_en": "OpenTelemetry traces missing in Jaeger",
     "url": "https://github.com/seyfullahbilgic/observability-lab/blob/main/docs/incidents.md",
     "publication_status": "published",
-    "match": "otel-missing-jaeger-traces"
+    "match": "otel-missing-jaeger-traces",
+    "match_type": "unique-lab-scenario"
   },
   {
     "source": "observability-lab",
@@ -457,7 +502,8 @@
     "title_en": "Application logs missing from Elasticsearch",
     "url": "https://github.com/seyfullahbilgic/observability-lab/blob/main/docs/incidents.md",
     "publication_status": "published",
-    "match": "elastic-missing-application-logs"
+    "match": "elastic-missing-application-logs",
+    "match_type": "unique-lab-scenario"
   },
   {
     "source": "observability-lab",
@@ -467,7 +513,8 @@
     "title_en": "Diagnosing a Prometheus scrape outage",
     "url": "https://github.com/seyfullahbilgic/observability-lab/blob/main/docs/incidents.md#reproduce-a-scrape-outage",
     "publication_status": "published",
-    "match": "prometheus-scrape-outage"
+    "match": "prometheus-scrape-outage",
+    "match_type": "unique-lab-scenario"
   },
   {
     "source": "observability-lab",
@@ -477,7 +524,8 @@
     "title_en": "Correlating an HTTP error spike with traces and logs",
     "url": "https://github.com/seyfullahbilgic/observability-lab/blob/main/docs/incidents.md",
     "publication_status": "published",
-    "match": "otel-error-spike-correlation"
+    "match": "otel-error-spike-correlation",
+    "match_type": "unique-lab-scenario"
   },
   {
     "source": "observability-lab",
@@ -487,7 +535,8 @@
     "title_en": "Investigating a latency regression with Prometheus",
     "url": "https://github.com/seyfullahbilgic/observability-lab/blob/main/docs/incidents.md",
     "publication_status": "published",
-    "match": "prometheus-latency-regression"
+    "match": "prometheus-latency-regression",
+    "match_type": "unique-lab-scenario"
   },
   {
     "source": "terraform-lab",
@@ -497,7 +546,8 @@
     "title_en": "Terraform port variable validation failure",
     "url": "https://github.com/seyfullahbilgic/terraform-lab/blob/main/README.md#walkthrough",
     "publication_status": "published",
-    "match": "terraform-variable-validation-port"
+    "match": "terraform-variable-validation-port",
+    "match_type": "unique-lab-scenario"
   },
   {
     "source": "article-drafts.json",
@@ -507,7 +557,8 @@
     "title_en": "Investigating Kubernetes Ingress 404 Errors",
     "url": "https://seyfullahbilgic.com/blog.html",
     "publication_status": "draft",
-    "match": null
+    "match": null,
+    "match_type": "draft-only"
   },
   {
     "source": "article-drafts.json",
@@ -517,7 +568,8 @@
     "title_en": "Updating SSL Certificates in Kubernetes",
     "url": "https://seyfullahbilgic.com/blog.html",
     "publication_status": "draft",
-    "match": null
+    "match": null,
+    "match_type": "draft-only"
   },
   {
     "source": "article-drafts.json",
@@ -527,7 +579,8 @@
     "title_en": "Trusting CA Certificates in Containers",
     "url": "https://seyfullahbilgic.com/blog.html",
     "publication_status": "draft",
-    "match": null
+    "match": null,
+    "match_type": "draft-only"
   },
   {
     "source": "article-drafts.json",
@@ -537,7 +590,8 @@
     "title_en": "Troubleshooting RabbitMQ PV/PVC Issues",
     "url": "https://seyfullahbilgic.com/blog.html",
     "publication_status": "draft",
-    "match": null
+    "match": null,
+    "match_type": "draft-only"
   },
   {
     "source": "article-drafts.json",
@@ -547,7 +601,8 @@
     "title_en": "Verifying S3 Connectivity from a Pod",
     "url": "https://seyfullahbilgic.com/blog.html",
     "publication_status": "draft",
-    "match": null
+    "match": null,
+    "match_type": "draft-only"
   },
   {
     "source": "article-drafts.json",
@@ -557,7 +612,8 @@
     "title_en": "Analyzing Logs and Traces in Kubernetes Applications",
     "url": "https://seyfullahbilgic.com/blog.html",
     "publication_status": "draft",
-    "match": null
+    "match": null,
+    "match_type": "draft-only"
   },
   {
     "source": "article-drafts.json",
@@ -567,7 +623,8 @@
     "title_en": "Identifying Application Slowdowns with Grafana",
     "url": "https://seyfullahbilgic.com/blog.html",
     "publication_status": "draft",
-    "match": null
+    "match": null,
+    "match_type": "draft-only"
   },
   {
     "source": "article-drafts.json",
@@ -577,7 +634,8 @@
     "title_en": "Deploying Applications with Helm and Terraform",
     "url": "https://seyfullahbilgic.com/blog.html",
     "publication_status": "draft",
-    "match": null
+    "match": null,
+    "match_type": "draft-only"
   },
   {
     "source": "article-drafts.json",
@@ -587,7 +645,8 @@
     "title_en": "Access and Connectivity Checks on Linux Servers",
     "url": "https://seyfullahbilgic.com/blog.html",
     "publication_status": "draft",
-    "match": null
+    "match": null,
+    "match_type": "draft-only"
   },
   {
     "source": "article-drafts.json",
@@ -597,7 +656,8 @@
     "title_en": "Managing Kubernetes ConfigMaps and Secrets",
     "url": "https://seyfullahbilgic.com/blog.html",
     "publication_status": "draft",
-    "match": null
+    "match": null,
+    "match_type": "draft-only"
   },
   {
     "source": "article-drafts.json",
@@ -607,7 +667,8 @@
     "title_en": "Converting PFX Certificates on Linux",
     "url": "https://seyfullahbilgic.com/blog.html",
     "publication_status": "draft",
-    "match": null
+    "match": null,
+    "match_type": "draft-only"
   },
   {
     "source": "article-drafts.json",
@@ -617,6 +678,7 @@
     "title_en": "Checking Access with Kubernetes Port Forwarding",
     "url": "https://seyfullahbilgic.com/blog.html",
     "publication_status": "draft",
-    "match": null
+    "match": null,
+    "match_type": "draft-only"
   }
 ]
