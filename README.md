@@ -1,13 +1,12 @@
 # Troubleshooting
 
-DevOps ve IT altyapısı sorun giderme arşivi. Yayımlanmış vaka çözümleri ve yeniden üretilebilir portföy lab senaryoları sabit slug ile tutulur.
+DevOps ve IT altyapısı sorun giderme arşivi.
 
 - [Web sitesi Çözümler arşivi](https://seyfullahbilgic.com/blog.html)
 - [Makine tarafından okunabilir indeks](index.json)
 - [Kaynak envanteri](inventory.json)
 - [12 taslak](drafts)
 
-GitHub dosya aramasında slug, ürün veya hata mesajını arayın. Kategori içinde ilgili Markdown dosyasını açarak kaynak ve doğrulama durumunu inceleyin.
 
 | Kategori | Makale |
 | --- | ---: |
@@ -114,16 +113,3 @@ GitHub dosya aramasında slug, ürün veya hata mesajını arayın. Kategori iç
 
 - [Terraform port değişkeni doğrulama hatası](categories/terraform/terraform-variable-validation-port.md)
 
-## Yeni çözüm ekleme
-
-1. Kategori ve slug için indeksi kontrol edin. Var olan çözümün slug değerini koruyun.
-2. Aynı kategorideki bir Markdown makalesini örnek alın. TR ve EN başlıkları, belirtileri, kaynağı, ortamı, teşhisi, çözümü ve doğrulama durumunu ekleyin.
-3. Yayımlanabilir içeriği `categories/` altında, taslağı `drafts/` altında tutun. `index.json` kaydını güncelleyin ve değişikliği PR ile incelemeye açın.
-
-Gerçek kimlik bilgisi, müşteri veya kurum adı, sunucu adı, IP ve özel yapılandırma eklemeyin. Riskli adımların etkisini, kapsamını ve geri dönüş yolunu yazın. Kaynakta eksik bilgi varsa açıkça belirtin.
-
-## Kaynak önceliği
-
-GitHub Markdown merkezi dokümantasyon kaynağıdır. Web sitesinde mevcut makaleler için Supabase yayımlama durumu ve içerik önceliklidir. Anonimleştirilen DNS makalesi mevcut site davranışı gereği yerel kayıttan sunulur. Supabase erişilemediğinde site yerel arşivi kullanır. GitHub kaynaklı lab ekleri ayrı JSON çıktısıyla, yalnızca slug boşsa gösterilir. Üretim verisi senkronizasyon aracı tarafından yazılmaz.
-
-Bu geçişte yerel JSON ile Supabase'deki 17 aynı slug eşleştirildi. Wazuh, macOS ajanı ve SharePoint/OneDrive belgeleri mevcut üç kayda ek kaynak oldu. Tarihsel `Virtualization` dosyası boştu.
