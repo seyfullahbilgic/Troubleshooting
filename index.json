@@ -1,0 +1,718 @@
+[
+  {
+    "slug": "vmware-ha-cluster-sorunu",
+    "category": "virtualization",
+    "tags": [
+      "VMware",
+      "ESXi",
+      "HA",
+      "Cluster"
+    ],
+    "title_tr": "VMware HA Cluster'ta Host Isolation Hatası",
+    "title_en": "VMware HA Cluster Host Isolation Error",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/categories/virtualization/vmware-ha-cluster-sorunu.md",
+    "website_url": "https://seyfullahbilgic.com/blog.html?post=vmware-ha-cluster-sorunu",
+    "publication_status": "published",
+    "verification_status": "unverified",
+    "source": [
+      "https://seyfullahbilgic.com/blog.html?post=vmware-ha-cluster-sorunu"
+    ],
+    "content_kind": "website"
+  },
+  {
+    "slug": "ad-fsmo-role-recovery",
+    "category": "system",
+    "tags": [
+      "Windows Server",
+      "Active Directory"
+    ],
+    "title_tr": "Domain Controller Arızası Sonrası FSMO Rollerinin Kurtarılması",
+    "title_en": "Recovering FSMO Roles After a Domain Controller Failure",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/categories/system/ad-fsmo-role-recovery.md",
+    "website_url": "https://seyfullahbilgic.com/blog.html?post=ad-fsmo-role-recovery",
+    "publication_status": "published",
+    "verification_status": "unverified",
+    "source": [
+      "https://seyfullahbilgic.com/blog.html?post=ad-fsmo-role-recovery"
+    ],
+    "content_kind": "website"
+  },
+  {
+    "slug": "gpo-not-applying-clients",
+    "category": "system",
+    "tags": [
+      "Windows Server",
+      "Active Directory",
+      "GPO"
+    ],
+    "title_tr": "Group Policy'lerin İstemcilere Uygulanmaması Sorunu",
+    "title_en": "Group Policies Not Applying to Client Machines",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/categories/system/gpo-not-applying-clients.md",
+    "website_url": "https://seyfullahbilgic.com/blog.html?post=gpo-not-applying-clients",
+    "publication_status": "published",
+    "verification_status": "unverified",
+    "source": [
+      "https://seyfullahbilgic.com/blog.html?post=gpo-not-applying-clients"
+    ],
+    "content_kind": "website"
+  },
+  {
+    "slug": "fortigate-ipsec-phase2-mismatch",
+    "category": "network",
+    "tags": [
+      "Fortigate",
+      "VPN",
+      "Firewall"
+    ],
+    "title_tr": "Fortigate Site-to-Site VPN Phase 2 Uyuşmazlığı",
+    "title_en": "Fortigate Site-to-Site VPN Phase 2 Mismatch",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/categories/network/fortigate-ipsec-phase2-mismatch.md",
+    "website_url": "https://seyfullahbilgic.com/blog.html?post=fortigate-ipsec-phase2-mismatch",
+    "publication_status": "published",
+    "verification_status": "unverified",
+    "source": [
+      "https://seyfullahbilgic.com/blog.html?post=fortigate-ipsec-phase2-mismatch"
+    ],
+    "content_kind": "website"
+  },
+  {
+    "slug": "veeam-backup-vss-failure",
+    "category": "backup",
+    "tags": [
+      "Veeam",
+      "Backup",
+      "DR"
+    ],
+    "title_tr": "Veeam Yedekleme İşlerinin VSS Hatasıyla Başarısız Olması",
+    "title_en": "Veeam Backup Jobs Failing with VSS Errors",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/categories/backup/veeam-backup-vss-failure.md",
+    "website_url": "https://seyfullahbilgic.com/blog.html?post=veeam-backup-vss-failure",
+    "publication_status": "published",
+    "verification_status": "unverified",
+    "source": [
+      "https://seyfullahbilgic.com/blog.html?post=veeam-backup-vss-failure"
+    ],
+    "content_kind": "website"
+  },
+  {
+    "slug": "exchange-mail-queue-stuck",
+    "category": "email",
+    "tags": [
+      "Exchange",
+      "Mail",
+      "Microsoft"
+    ],
+    "title_tr": "Exchange Sunucusunda Mail Kuyruğunun Tıkanması",
+    "title_en": "Exchange Server Mail Queue Getting Stuck",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/categories/email/exchange-mail-queue-stuck.md",
+    "website_url": "https://seyfullahbilgic.com/blog.html?post=exchange-mail-queue-stuck",
+    "publication_status": "published",
+    "verification_status": "unverified",
+    "source": [
+      "https://seyfullahbilgic.com/blog.html?post=exchange-mail-queue-stuck"
+    ],
+    "content_kind": "website"
+  },
+  {
+    "slug": "linux-disk-full-log-rotation",
+    "category": "system",
+    "tags": [
+      "Linux",
+      "Bash"
+    ],
+    "title_tr": "Linux Sunucuda Log Dosyalarının Diski Doldurması",
+    "title_en": "Log Files Filling Up Disk on a Linux Server",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/categories/system/linux-disk-full-log-rotation.md",
+    "website_url": "https://seyfullahbilgic.com/blog.html?post=linux-disk-full-log-rotation",
+    "publication_status": "published",
+    "verification_status": "unverified",
+    "source": [
+      "https://seyfullahbilgic.com/blog.html?post=linux-disk-full-log-rotation"
+    ],
+    "content_kind": "website"
+  },
+  {
+    "slug": "mikrotik-high-cpu-winbox",
+    "category": "network",
+    "tags": [
+      "Mikrotik",
+      "RouterOS"
+    ],
+    "title_tr": "Mikrotik Router'da Ani Yüksek CPU Kullanımı",
+    "title_en": "Sudden High CPU Usage on a Mikrotik Router",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/categories/network/mikrotik-high-cpu-winbox.md",
+    "website_url": "https://seyfullahbilgic.com/blog.html?post=mikrotik-high-cpu-winbox",
+    "publication_status": "published",
+    "verification_status": "unverified",
+    "source": [
+      "https://seyfullahbilgic.com/blog.html?post=mikrotik-high-cpu-winbox"
+    ],
+    "content_kind": "website"
+  },
+  {
+    "slug": "sql-server-suspect-database",
+    "category": "database",
+    "tags": [
+      "SQL Server",
+      "MSSQL"
+    ],
+    "title_tr": "SQL Server Veritabanının 'Suspect' Duruma Düşmesi",
+    "title_en": "SQL Server Database Going into 'Suspect' Mode",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/categories/database/sql-server-suspect-database.md",
+    "website_url": "https://seyfullahbilgic.com/blog.html?post=sql-server-suspect-database",
+    "publication_status": "published",
+    "verification_status": "unverified",
+    "source": [
+      "https://seyfullahbilgic.com/blog.html?post=sql-server-suspect-database"
+    ],
+    "content_kind": "website"
+  },
+  {
+    "slug": "endpoint-central-agent-offline",
+    "category": "security",
+    "tags": [
+      "Endpoint Central",
+      "Patch",
+      "ITSM"
+    ],
+    "title_tr": "Endpoint Central Ajanlarının Sunucuyla İletişim Kesmesi",
+    "title_en": "Endpoint Central Agents Losing Communication with the Server",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/categories/security/endpoint-central-agent-offline.md",
+    "website_url": "https://seyfullahbilgic.com/blog.html?post=endpoint-central-agent-offline",
+    "publication_status": "published",
+    "verification_status": "unverified",
+    "source": [
+      "https://seyfullahbilgic.com/blog.html?post=endpoint-central-agent-offline"
+    ],
+    "content_kind": "website"
+  },
+  {
+    "slug": "dns-resolution-after-migration",
+    "category": "network",
+    "tags": [
+      "Windows Server",
+      "Active Directory",
+      "DNS"
+    ],
+    "title_tr": "Sunucu Taşıma Sonrası İç Ağda DNS Çözümleme Sorunları",
+    "title_en": "Internal DNS Resolution Issues After a Server Migration",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/categories/network/dns-resolution-after-migration.md",
+    "website_url": "https://seyfullahbilgic.com/blog.html?post=dns-resolution-after-migration",
+    "publication_status": "published",
+    "verification_status": "unverified",
+    "source": [
+      "https://seyfullahbilgic.com/blog.html?post=dns-resolution-after-migration"
+    ],
+    "content_kind": "website"
+  },
+  {
+    "slug": "wazuh-dashboard-illegal-argument-exception",
+    "category": "security",
+    "tags": [
+      "Wazuh",
+      "OpenSearch",
+      "SIEM",
+      "Monitoring"
+    ],
+    "title_tr": "Wazuh Dashboard'da 'illegal_argument_exception' Hatasının Çözümü",
+    "title_en": "Fixing Wazuh Dashboard's 'illegal_argument_exception' Error",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/categories/security/wazuh-dashboard-illegal-argument-exception.md",
+    "website_url": "https://seyfullahbilgic.com/blog.html?post=wazuh-dashboard-illegal-argument-exception",
+    "publication_status": "published",
+    "verification_status": "unverified",
+    "source": [
+      "https://seyfullahbilgic.com/blog.html?post=wazuh-dashboard-illegal-argument-exception",
+      "https://github.com/seyfullahbilgic/Wazuh-Mapping-Fix"
+    ],
+    "content_kind": "website"
+  },
+  {
+    "slug": "endpoint-central-macos-apple-silicon-agent",
+    "category": "security",
+    "tags": [
+      "Endpoint Central",
+      "macOS",
+      "Apple Silicon"
+    ],
+    "title_tr": "Apple Silicon Mac'lerde Endpoint Central Ajanı 'Bad CPU type' Hatası",
+    "title_en": "Endpoint Central Agent 'Bad CPU Type' Error on Apple Silicon Macs",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/categories/security/endpoint-central-macos-apple-silicon-agent.md",
+    "website_url": "https://seyfullahbilgic.com/blog.html?post=endpoint-central-macos-apple-silicon-agent",
+    "publication_status": "published",
+    "verification_status": "unverified",
+    "source": [
+      "https://seyfullahbilgic.com/blog.html?post=endpoint-central-macos-apple-silicon-agent",
+      "https://github.com/seyfullahbilgic/ManageEngine-Endpoint-Central-macOS-Apple-Silicon-Agent-Installation-Guide"
+    ],
+    "content_kind": "website"
+  },
+  {
+    "slug": "virtualbox-document-is-empty-e-fail",
+    "category": "virtualization",
+    "tags": [
+      "VirtualBox",
+      "Virtualization",
+      "Snapshot"
+    ],
+    "title_tr": "VirtualBox \"Document is empty\" Hatası (E_FAIL 0x80004005)",
+    "title_en": "VirtualBox \"Document is empty\" Error (E_FAIL 0x80004005)",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/categories/virtualization/virtualbox-document-is-empty-e-fail.md",
+    "website_url": "https://seyfullahbilgic.com/blog.html?post=virtualbox-document-is-empty-e-fail",
+    "publication_status": "published",
+    "verification_status": "unverified",
+    "source": [
+      "https://seyfullahbilgic.com/blog.html?post=virtualbox-document-is-empty-e-fail"
+    ],
+    "content_kind": "website"
+  },
+  {
+    "slug": "virtualbox-nvram-verr-vfs-unsupported-format",
+    "category": "virtualization",
+    "tags": [
+      "VirtualBox",
+      "Virtualization",
+      "EFI",
+      "NVRAM"
+    ],
+    "title_tr": "VirtualBox NVRAM Hatası: VERR_VFS_UNSUPPORTED_FORMAT",
+    "title_en": "VirtualBox NVRAM Error: VERR_VFS_UNSUPPORTED_FORMAT",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/categories/virtualization/virtualbox-nvram-verr-vfs-unsupported-format.md",
+    "website_url": "https://seyfullahbilgic.com/blog.html?post=virtualbox-nvram-verr-vfs-unsupported-format",
+    "publication_status": "published",
+    "verification_status": "unverified",
+    "source": [
+      "https://seyfullahbilgic.com/blog.html?post=virtualbox-nvram-verr-vfs-unsupported-format"
+    ],
+    "content_kind": "website"
+  },
+  {
+    "slug": "ssllabs-cache-eski-tls-sonucu",
+    "category": "security",
+    "tags": [
+      "SSL/TLS",
+      "Cloudflare",
+      "SSL Labs",
+      "OpenSSL"
+    ],
+    "title_tr": "Cloudflare'de TLS 1.0/1.1 Kapalı Ama SSL Labs Hâlâ \"Açık\" Gösteriyor",
+    "title_en": "Cloudflare TLS 1.0/1.1 Disabled but SSL Labs Still Shows It as Enabled",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/categories/security/ssllabs-cache-eski-tls-sonucu.md",
+    "website_url": "https://seyfullahbilgic.com/blog.html?post=ssllabs-cache-eski-tls-sonucu",
+    "publication_status": "published",
+    "verification_status": "unverified",
+    "source": [
+      "https://seyfullahbilgic.com/blog.html?post=ssllabs-cache-eski-tls-sonucu"
+    ],
+    "content_kind": "website"
+  },
+  {
+    "slug": "sharepoint-onedrive-reactivated-account-access",
+    "category": "system",
+    "tags": [
+      "SharePoint",
+      "OneDrive",
+      "Microsoft 365",
+      "PowerShell"
+    ],
+    "title_tr": "SharePoint & OneDrive - Yeniden Aktif Edilen Hesaplarda Erişim Sorunu",
+    "title_en": "SharePoint & OneDrive - Access Issues on Reactivated Accounts",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/categories/system/sharepoint-onedrive-reactivated-account-access.md",
+    "website_url": "https://seyfullahbilgic.com/blog.html?post=sharepoint-onedrive-reactivated-account-access",
+    "publication_status": "published",
+    "verification_status": "unverified",
+    "source": [
+      "https://seyfullahbilgic.com/blog.html?post=sharepoint-onedrive-reactivated-account-access",
+      "https://github.com/seyfullahbilgic/sharepoint-onedrive-access-fixer"
+    ],
+    "content_kind": "website"
+  },
+  {
+    "slug": "kubernetes-crashloopbackoff",
+    "category": "kubernetes",
+    "tags": [
+      "Kubernetes"
+    ],
+    "title_tr": "Kubernetes CrashLoopBackOff teşhisi",
+    "title_en": "Diagnosing Kubernetes CrashLoopBackOff",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/categories/kubernetes/kubernetes-crashloopbackoff.md",
+    "website_url": "https://seyfullahbilgic.com/blog.html?post=kubernetes-crashloopbackoff",
+    "publication_status": "published",
+    "verification_status": "unverified",
+    "source": [
+      "https://github.com/seyfullahbilgic/kubernetes-lab/blob/main/scenarios/crashloop/README.md"
+    ],
+    "content_kind": "lab"
+  },
+  {
+    "slug": "kubernetes-imagepullbackoff",
+    "category": "kubernetes",
+    "tags": [
+      "Kubernetes"
+    ],
+    "title_tr": "Kubernetes ImagePullBackOff teşhisi",
+    "title_en": "Diagnosing Kubernetes ImagePullBackOff",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/categories/kubernetes/kubernetes-imagepullbackoff.md",
+    "website_url": "https://seyfullahbilgic.com/blog.html?post=kubernetes-imagepullbackoff",
+    "publication_status": "published",
+    "verification_status": "unverified",
+    "source": [
+      "https://github.com/seyfullahbilgic/kubernetes-lab/blob/main/scenarios/image-pull/README.md"
+    ],
+    "content_kind": "lab"
+  },
+  {
+    "slug": "kubernetes-service-dns-http",
+    "category": "kubernetes",
+    "tags": [
+      "Kubernetes"
+    ],
+    "title_tr": "Kubernetes Service DNS ve HTTP erişimi",
+    "title_en": "Diagnosing Kubernetes Service DNS and HTTP access",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/categories/kubernetes/kubernetes-service-dns-http.md",
+    "website_url": "https://seyfullahbilgic.com/blog.html?post=kubernetes-service-dns-http",
+    "publication_status": "published",
+    "verification_status": "unverified",
+    "source": [
+      "https://github.com/seyfullahbilgic/kubernetes-lab/blob/main/scenarios/dns/README.md"
+    ],
+    "content_kind": "lab"
+  },
+  {
+    "slug": "kubernetes-rollout-rollback",
+    "category": "kubernetes",
+    "tags": [
+      "Kubernetes"
+    ],
+    "title_tr": "Kubernetes Deployment sürümünü geri alma",
+    "title_en": "Rolling back a Kubernetes Deployment",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/categories/kubernetes/kubernetes-rollout-rollback.md",
+    "website_url": "https://seyfullahbilgic.com/blog.html?post=kubernetes-rollout-rollback",
+    "publication_status": "published",
+    "verification_status": "unverified",
+    "source": [
+      "https://github.com/seyfullahbilgic/kubernetes-lab/blob/main/scenarios/rollout/README.md"
+    ],
+    "content_kind": "lab"
+  },
+  {
+    "slug": "kubernetes-rbac-networkpolicy-access",
+    "category": "kubernetes",
+    "tags": [
+      "Kubernetes"
+    ],
+    "title_tr": "Kubernetes RBAC ve NetworkPolicy erişim teşhisi",
+    "title_en": "Checking Kubernetes RBAC and NetworkPolicy access",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/categories/kubernetes/kubernetes-rbac-networkpolicy-access.md",
+    "website_url": "https://seyfullahbilgic.com/blog.html?post=kubernetes-rbac-networkpolicy-access",
+    "publication_status": "published",
+    "verification_status": "unverified",
+    "source": [
+      "https://github.com/seyfullahbilgic/kubernetes-lab/blob/main/scenarios/access/README.md"
+    ],
+    "content_kind": "lab"
+  },
+  {
+    "slug": "docker-compose-service-discovery",
+    "category": "docker",
+    "tags": [
+      "Docker"
+    ],
+    "title_tr": "Docker Compose servis adıyla erişim sorunu",
+    "title_en": "Docker Compose service discovery failure",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/categories/docker/docker-compose-service-discovery.md",
+    "website_url": "https://seyfullahbilgic.com/blog.html?post=docker-compose-service-discovery",
+    "publication_status": "published",
+    "verification_status": "unverified",
+    "source": [
+      "https://github.com/seyfullahbilgic/docker-lab/blob/main/README.md#troubleshoot"
+    ],
+    "content_kind": "lab"
+  },
+  {
+    "slug": "docker-compose-volume-write-permission",
+    "category": "docker",
+    "tags": [
+      "Docker"
+    ],
+    "title_tr": "Docker Compose volume yazma izni sorunu",
+    "title_en": "Docker Compose volume write permission issue",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/categories/docker/docker-compose-volume-write-permission.md",
+    "website_url": "https://seyfullahbilgic.com/blog.html?post=docker-compose-volume-write-permission",
+    "publication_status": "published",
+    "verification_status": "unverified",
+    "source": [
+      "https://github.com/seyfullahbilgic/docker-lab/blob/main/README.md#troubleshoot"
+    ],
+    "content_kind": "lab"
+  },
+  {
+    "slug": "otel-missing-jaeger-traces",
+    "category": "observability",
+    "tags": [
+      "Observability"
+    ],
+    "title_tr": "OpenTelemetry trace'lerinin Jaeger'da görünmemesi",
+    "title_en": "OpenTelemetry traces missing in Jaeger",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/categories/observability/otel-missing-jaeger-traces.md",
+    "website_url": "https://seyfullahbilgic.com/blog.html?post=otel-missing-jaeger-traces",
+    "publication_status": "published",
+    "verification_status": "unverified",
+    "source": [
+      "https://github.com/seyfullahbilgic/observability-lab/blob/main/docs/incidents.md"
+    ],
+    "content_kind": "lab"
+  },
+  {
+    "slug": "elastic-missing-application-logs",
+    "category": "observability",
+    "tags": [
+      "Observability"
+    ],
+    "title_tr": "Elasticsearch'te uygulama loglarının bulunamaması",
+    "title_en": "Application logs missing from Elasticsearch",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/categories/observability/elastic-missing-application-logs.md",
+    "website_url": "https://seyfullahbilgic.com/blog.html?post=elastic-missing-application-logs",
+    "publication_status": "published",
+    "verification_status": "unverified",
+    "source": [
+      "https://github.com/seyfullahbilgic/observability-lab/blob/main/docs/incidents.md"
+    ],
+    "content_kind": "lab"
+  },
+  {
+    "slug": "prometheus-scrape-outage",
+    "category": "monitoring",
+    "tags": [
+      "Monitoring"
+    ],
+    "title_tr": "Prometheus scrape kesintisini teşhis etme",
+    "title_en": "Diagnosing a Prometheus scrape outage",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/categories/monitoring/prometheus-scrape-outage.md",
+    "website_url": "https://seyfullahbilgic.com/blog.html?post=prometheus-scrape-outage",
+    "publication_status": "published",
+    "verification_status": "unverified",
+    "source": [
+      "https://github.com/seyfullahbilgic/observability-lab/blob/main/docs/incidents.md#reproduce-a-scrape-outage"
+    ],
+    "content_kind": "lab"
+  },
+  {
+    "slug": "otel-error-spike-correlation",
+    "category": "observability",
+    "tags": [
+      "Observability"
+    ],
+    "title_tr": "HTTP hata artışını trace ve log ile inceleme",
+    "title_en": "Correlating an HTTP error spike with traces and logs",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/categories/observability/otel-error-spike-correlation.md",
+    "website_url": "https://seyfullahbilgic.com/blog.html?post=otel-error-spike-correlation",
+    "publication_status": "published",
+    "verification_status": "unverified",
+    "source": [
+      "https://github.com/seyfullahbilgic/observability-lab/blob/main/docs/incidents.md"
+    ],
+    "content_kind": "lab"
+  },
+  {
+    "slug": "prometheus-latency-regression",
+    "category": "monitoring",
+    "tags": [
+      "Monitoring"
+    ],
+    "title_tr": "Prometheus ile gecikme artışını inceleme",
+    "title_en": "Investigating a latency regression with Prometheus",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/categories/monitoring/prometheus-latency-regression.md",
+    "website_url": "https://seyfullahbilgic.com/blog.html?post=prometheus-latency-regression",
+    "publication_status": "published",
+    "verification_status": "unverified",
+    "source": [
+      "https://github.com/seyfullahbilgic/observability-lab/blob/main/docs/incidents.md"
+    ],
+    "content_kind": "lab"
+  },
+  {
+    "slug": "terraform-variable-validation-port",
+    "category": "terraform",
+    "tags": [
+      "Terraform"
+    ],
+    "title_tr": "Terraform port değişkeni doğrulama hatası",
+    "title_en": "Terraform port variable validation failure",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/categories/terraform/terraform-variable-validation-port.md",
+    "website_url": "https://seyfullahbilgic.com/blog.html?post=terraform-variable-validation-port",
+    "publication_status": "published",
+    "verification_status": "unverified",
+    "source": [
+      "https://github.com/seyfullahbilgic/terraform-lab/blob/main/README.md#walkthrough"
+    ],
+    "content_kind": "lab"
+  },
+  {
+    "slug": "draft-01",
+    "category": "kubernetes",
+    "tags": [],
+    "title_tr": "Kubernetes Ingress 404 Hatasının Analizi",
+    "title_en": "Investigating Kubernetes Ingress 404 Errors",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/drafts/draft-01.md",
+    "website_url": null,
+    "publication_status": "draft",
+    "verification_status": "unverified",
+    "source": [
+      "https://seyfullahbilgic.com/blog.html"
+    ]
+  },
+  {
+    "slug": "draft-02",
+    "category": "kubernetes",
+    "tags": [],
+    "title_tr": "Kubernetes Ortamında SSL Sertifikası Güncelleme",
+    "title_en": "Updating SSL Certificates in Kubernetes",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/drafts/draft-02.md",
+    "website_url": null,
+    "publication_status": "draft",
+    "verification_status": "unverified",
+    "source": [
+      "https://seyfullahbilgic.com/blog.html"
+    ]
+  },
+  {
+    "slug": "draft-03",
+    "category": "docker",
+    "tags": [],
+    "title_tr": "Container İçerisinde CA Sertifikası Tanımlama",
+    "title_en": "Trusting CA Certificates in Containers",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/drafts/draft-03.md",
+    "website_url": null,
+    "publication_status": "draft",
+    "verification_status": "unverified",
+    "source": [
+      "https://seyfullahbilgic.com/blog.html"
+    ]
+  },
+  {
+    "slug": "draft-04",
+    "category": "storage",
+    "tags": [],
+    "title_tr": "RabbitMQ PV/PVC Sorunlarının Giderilmesi",
+    "title_en": "Troubleshooting RabbitMQ PV/PVC Issues",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/drafts/draft-04.md",
+    "website_url": null,
+    "publication_status": "draft",
+    "verification_status": "unverified",
+    "source": [
+      "https://seyfullahbilgic.com/blog.html"
+    ]
+  },
+  {
+    "slug": "draft-05",
+    "category": "storage",
+    "tags": [],
+    "title_tr": "Pod İçerisinden S3 Bağlantısını Doğrulama",
+    "title_en": "Verifying S3 Connectivity from a Pod",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/drafts/draft-05.md",
+    "website_url": null,
+    "publication_status": "draft",
+    "verification_status": "unverified",
+    "source": [
+      "https://seyfullahbilgic.com/blog.html"
+    ]
+  },
+  {
+    "slug": "draft-06",
+    "category": "observability",
+    "tags": [],
+    "title_tr": "Kubernetes Uygulamalarında Log ve Trace Analizi",
+    "title_en": "Analyzing Logs and Traces in Kubernetes Applications",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/drafts/draft-06.md",
+    "website_url": null,
+    "publication_status": "draft",
+    "verification_status": "unverified",
+    "source": [
+      "https://seyfullahbilgic.com/blog.html"
+    ]
+  },
+  {
+    "slug": "draft-07",
+    "category": "monitoring",
+    "tags": [],
+    "title_tr": "Grafana ile Uygulama Yavaşlıklarının Tespiti",
+    "title_en": "Identifying Application Slowdowns with Grafana",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/drafts/draft-07.md",
+    "website_url": null,
+    "publication_status": "draft",
+    "verification_status": "unverified",
+    "source": [
+      "https://seyfullahbilgic.com/blog.html"
+    ]
+  },
+  {
+    "slug": "draft-08",
+    "category": "helm",
+    "tags": [],
+    "title_tr": "Helm ve Terraform ile Uygulama Kurulumu",
+    "title_en": "Deploying Applications with Helm and Terraform",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/drafts/draft-08.md",
+    "website_url": null,
+    "publication_status": "draft",
+    "verification_status": "unverified",
+    "source": [
+      "https://seyfullahbilgic.com/blog.html"
+    ]
+  },
+  {
+    "slug": "draft-09",
+    "category": "linux",
+    "tags": [],
+    "title_tr": "Linux Sunucularda Erişim ve Bağlantı Testleri",
+    "title_en": "Access and Connectivity Checks on Linux Servers",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/drafts/draft-09.md",
+    "website_url": null,
+    "publication_status": "draft",
+    "verification_status": "unverified",
+    "source": [
+      "https://seyfullahbilgic.com/blog.html"
+    ]
+  },
+  {
+    "slug": "draft-10",
+    "category": "kubernetes",
+    "tags": [],
+    "title_tr": "Kubernetes ConfigMap ve Secret Yönetimi",
+    "title_en": "Managing Kubernetes ConfigMaps and Secrets",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/drafts/draft-10.md",
+    "website_url": null,
+    "publication_status": "draft",
+    "verification_status": "unverified",
+    "source": [
+      "https://seyfullahbilgic.com/blog.html"
+    ]
+  },
+  {
+    "slug": "draft-11",
+    "category": "security",
+    "tags": [],
+    "title_tr": "Linux Ortamında PFX Sertifikalarının Dönüştürülmesi",
+    "title_en": "Converting PFX Certificates on Linux",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/drafts/draft-11.md",
+    "website_url": null,
+    "publication_status": "draft",
+    "verification_status": "unverified",
+    "source": [
+      "https://seyfullahbilgic.com/blog.html"
+    ]
+  },
+  {
+    "slug": "draft-12",
+    "category": "kubernetes",
+    "tags": [],
+    "title_tr": "Kubernetes Port Forward ile Erişim Kontrolü",
+    "title_en": "Checking Access with Kubernetes Port Forwarding",
+    "github_url": "https://github.com/seyfullahbilgic/Troubleshooting/blob/main/drafts/draft-12.md",
+    "website_url": null,
+    "publication_status": "draft",
+    "verification_status": "unverified",
+    "source": [
+      "https://seyfullahbilgic.com/blog.html"
+    ]
+  }
+]
